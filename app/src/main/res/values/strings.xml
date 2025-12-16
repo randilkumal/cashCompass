@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">CashCompass</string>
+    <string name="confirm">Confirm</string>
+    <string name="enter_4_digit_passcode">Enter 4-digit passcode</string>
+    <string name="set_passcode">Set Passcode</string>
+    <string name="save">Save</string>
+    <string name="expense">Expense</string>
+    <string name="category">Category</string>
+    <string name="title">Title</string>
+    <string name="amount">Amount</string>
+    <string name="save_settings">Save Settings</string>
+    <string name="restore_from_backup">Restore from Backup</string>
+    <string name="create_backup">Create Backup</string>
+    <string name="enable_budget_alerts">Enable Budget Alerts</string>
+    <string name="set_reminder_time">Set Reminder Time</string>
+</resources>
